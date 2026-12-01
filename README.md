@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Botyard</h1>
-  <p><strong>A self-hosted PaaS for Telegram and Discord bots.</strong></p>
+  <p><strong>A PaaS for Telegram and Discord bots.</strong></p>
   <p>Deploy from a ZIP archive or GitHub repository, run bots in isolated Docker containers, and manage them from one dashboard.</p>
   <p>
     <img src="https://img.shields.io/badge/Node.js-18%2B-339933?logo=nodedotjs&logoColor=white" alt="Node.js 18+" />
