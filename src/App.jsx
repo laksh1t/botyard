@@ -72,6 +72,13 @@ export default function App() {
     go("#/dashboard");
   };
 
+  const handleLogout = () => {
+    localStorage.removeItem("botyard_token");
+    setUser(null);
+    setBots([]);
+    go("#/");
+  };
+
   if (authLoading) return <div style={{ background: C.bg, minHeight: '100vh', color: C.textDim, display: "flex", justifyContent: "center", alignItems: "center" }}>Loading...</div>;
 
   // ── public routes (no sidebar) ──────────────────────────────────────
@@ -97,7 +104,7 @@ export default function App() {
     <>
       <style>{globalCss}</style>
       <div style={{ display: "flex", minHeight: "100vh" }}>
-        <Sidebar hash={hash} user={user} />
+        <Sidebar hash={hash} user={user} onLogout={handleLogout} />
         <main style={{ marginLeft: 200, flex: 1, padding: "32px 36px", background: C.bg, minHeight: "100vh" }}>
           {renderPage()}
         </main>

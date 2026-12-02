@@ -2,7 +2,7 @@
 import { C, FONTS } from "../styles/theme";
 import { NAV_LINKS } from "../data/mockData";
 
-export function Sidebar({ hash, user }) {
+export function Sidebar({ hash, user, onLogout }) {
   return (
     <aside style={{
       width: 200, position: "fixed", top: 0, left: 0, height: "100vh",
@@ -57,7 +57,10 @@ export function Sidebar({ hash, user }) {
           </div>
           <div style={{ fontSize: 11, color: C.textDim }}>hobby plan</div>
         </div>
-        <a href="#/" style={{ color: C.textDim, fontSize: 13, textDecoration: "none" }} title="logout">↩</a>
+        <button type="button" onClick={onLogout} title="Log out" aria-label="Log out" style={{
+          background: "none", border: "none", padding: 0, cursor: "pointer",
+          color: C.textDim, fontSize: 13, fontFamily: FONTS.sans,
+        }}>↩</button>
       </div>
     </aside>
   );
